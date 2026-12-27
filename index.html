@@ -6,66 +6,28 @@
   <title>Krona Consulting</title>
   <meta name="description" content="Krona Consulting – independent software and games, makers of Rocket Hop.">
   <link rel="icon" type="image/png" href="img/favicon.png">
-  <style>
-    :root {
-      --ink: #2b2140;
-      --muted: #6b5f80;
-      --accent: #ff7a3d;
-      --card: #ffffffd9;
-    }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; }
-    body {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: var(--ink);
-      background: linear-gradient(180deg, #8f5bd6 0%, #d77fd8 55%, #ffb3c7 100%);
-      background-attachment: fixed;
-      line-height: 1.5;
-    }
-    header, main, footer { width: 100%; max-width: 880px; margin: 0 auto; padding: 0 24px; }
-    header { padding-top: 32px; color: #fff; }
-    header .brand { font-weight: 700; font-size: 1.25rem; letter-spacing: 0.02em; }
-    main { flex: 1; padding-top: 48px; padding-bottom: 48px; }
-    h1 { color: #fff; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; margin: 0 0 12px; }
-    .lead { color: #fff; opacity: 0.92; font-size: 1.15rem; margin: 0 0 40px; max-width: 34em; }
-    .card {
-      display: flex; gap: 24px; align-items: center;
-      background: var(--card);
-      border-radius: 24px; padding: 24px;
-      box-shadow: 0 12px 40px rgba(43, 33, 64, 0.18);
-    }
-    .card img { width: 128px; height: 128px; border-radius: 28px; flex-shrink: 0; }
-    .card h2 { margin: 0 0 4px; font-size: 1.6rem; }
-    .card p { margin: 0 0 8px; color: var(--muted); }
-    .badge {
-      display: inline-block; padding: 4px 12px; border-radius: 999px;
-      background: var(--accent); color: #fff; font-weight: 600; font-size: 0.85rem;
-    }
-    footer { padding-bottom: 32px; color: #fff; font-size: 0.95rem; }
-    footer a { color: #fff; }
-    @media (max-width: 560px) {
-      .card { flex-direction: column; text-align: center; }
-    }
-  </style>
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
   <header>
-    <div class="brand">Krona Consulting</div>
+    <a class="brand" href="./">Krona Consulting</a>
+    <nav>
+      <a href="rockethop/">Rocket Hop</a>
+      <a href="mailto:support@kronaconsulting.com">Contact</a>
+    </nav>
   </header>
 
   <main>
     <h1>Software and games, made with care.</h1>
     <p class="lead">Krona Consulting is an independent studio building apps and mobile games.</p>
 
-    <section class="card" aria-label="Rocket Hop">
-      <img src="img/rockethop-icon.png" alt="Rocket Hop app icon">
+    <section class="card product" aria-label="Rocket Hop">
+      <a href="rockethop/"><img src="img/rockethop-icon.png" alt="Rocket Hop app icon"></a>
       <div>
-        <h2>Rocket Hop</h2>
+        <h2><a href="rockethop/" style="color: inherit; text-decoration: none;">Rocket Hop</a></h2>
         <p>A cosy physics lander: fly a little rocket from pad to pad across six handcrafted worlds. Easy to fly, hard to ace.</p>
         <span class="badge">Coming soon to iPhone, iPad and Android</span>
+        <div class="links"><a href="rockethop/">More about Rocket Hop →</a></div>
       </div>
     </section>
   </main>

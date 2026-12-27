@@ -3,38 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Krona Consulting</title>
-  <meta name="description" content="Krona Consulting – independent software and games, makers of Rocket Hop.">
-  <link rel="icon" type="image/png" href="img/favicon.png">
-  <link rel="stylesheet" href="css/site.css">
+  <title>Krona Consulting – .NET, React Native and Unity development</title>
+  <meta name="description" content="Magnus Krona Consulting AB: senior software consultant with 25+ years of experience. .NET and C# backends, React Native apps and Unity games.">
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="icon" type="image/png" href="img/logo-32.png">
+  <link rel="apple-touch-icon" href="img/logo-180.png">
+  <link rel="stylesheet" href="css/business.css">
 </head>
 <body>
-  <header>
-    <a class="brand" href="./">Krona Consulting</a>
-    <nav>
-      <a href="rockethop/">Rocket Hop</a>
-      <a href="mailto:support@kronaconsulting.com">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img class="brand-logo" src="img/logo-mark.svg" alt="" width="32" height="32">Krona Consulting</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="projects/">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <h1>Software and games, made with care.</h1>
-    <p class="lead">Krona Consulting (Magnus Krona Consulting AB) is an independent studio building apps and mobile games.</p>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Magnus Krona Consulting AB</p>
+        <h1>Software that works,<br><span>from backend to app store.</span></h1>
+        <p class="lead">I help companies build and grow their systems: robust .NET backends, business platforms like CRMs and
+          booking systems, and mobile apps that people enjoy using.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:hello@kronaconsulting.com">Get in touch</a>
+          <a class="btn btn-ghost" href="projects/">See projects</a>
+        </div>
+        <ul class="facts">
+          <li><strong>25+ years</strong> in software</li>
+          <li><strong>.NET · React Native · Unity</strong></li>
+          <li><strong>Remote</strong> first</li>
+        </ul>
+      </div>
+    </section>
 
-    <section class="card product" aria-label="Rocket Hop">
-      <a href="rockethop/"><img src="img/rockethop-icon.png" alt="Rocket Hop app icon"></a>
-      <div>
-        <h2><a href="rockethop/" style="color: inherit; text-decoration: none;">Rocket Hop</a></h2>
-        <p>A cosy physics lander: fly a little rocket from pad to pad across six handcrafted worlds. Easy to fly, hard to ace.</p>
-        <span class="badge">Coming soon to iPhone, iPad and Android</span>
-        <div class="links"><a href="rockethop/">More about Rocket Hop →</a></div>
+    <section id="services">
+      <div class="wrap">
+        <p class="eyebrow">Services</p>
+        <h2>What I can help you with</h2>
+        <div class="grid" style="margin-top: 28px;">
+          <div class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Software development</h3>
+            <p>Backends, APIs and business systems in .NET and C#, with web and mobile front ends in React and React Native. CRMs, booking engines and customer portals.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3>Architecture</h3>
+            <p>System design that holds up over time: clear structure, solid integrations and a path from the first version to a platform that grows with your business.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
+            </div>
+            <h3>Mobile &amp; apps</h3>
+            <p>iOS and Android apps built with React Native, and games built with Unity, all the way to release on the App Store and Google Play.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Hi, I'm Magnus</h2>
+          <p>I've worked in software for more than 25 years, including co-owning a software company in the early 2000s.
+            Today I run Magnus Krona Consulting AB and work with clients mainly remotely.</p>
+          <p>My core is .NET and C# on the backend, with React Native on the front end. I build business systems and
+            mobile apps for clients, and games in Unity, like my own <a href="rockethop/">Rocket Hop</a>.</p>
+          <p>I'm genuinely excited about AI and what it lets a developer do today. I use it every day to move faster
+            without cutting corners. When I'm not coding, I'm probably on the golf course.</p>
+        </div>
+        <div class="card">
+          <h3>At a glance</h3>
+          <ul class="checklist">
+            <li>25+ years of software development</li>
+            <li>.NET and C# backends and APIs</li>
+            <li>React Native apps for iOS and Android</li>
+            <li>Unity games, from prototype to store</li>
+            <li>AI-assisted development</li>
+            <li>Remote first</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="clients">
+      <div class="wrap">
+        <p class="eyebrow">Selected clients</p>
+        <h2>Trusted by</h2>
+        <ul class="clients" style="margin-top: 20px;">
+          <li>PT Golf International</li>
+          <li>Toplix</li>
+        </ul>
+        <p style="margin-top: 22px;"><a href="projects/">Read about the projects →</a></p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something</h2>
+        <p class="lead">Have a project in mind, or need an experienced developer on your team? Send me a few lines and I'll get back to you.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:hello@kronaconsulting.com">hello@kronaconsulting.com</a>
+          <a class="btn btn-ghost" href="https://se.linkedin.com/in/kronamagnus">LinkedIn</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>Contact: <a href="mailto:support@kronaconsulting.com">support@kronaconsulting.com</a></p>
-    <p>&copy; 2026 Magnus Krona Consulting AB</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 Magnus Krona Consulting AB</span>
+      <nav>
+        <a href="projects/">Projects</a>
+        <a href="rockethop/">Rocket Hop</a>
+        <a href="mailto:hello@kronaconsulting.com">hello@kronaconsulting.com</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
